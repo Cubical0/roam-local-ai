@@ -1,0 +1,25 @@
+# Python
+.venv/
+**/.venv/
+__pycache__/
+*.py[cod]
+
+# Node
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Agent backups
+agent_backups/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
